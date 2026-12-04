@@ -1,0 +1,30 @@
+/* WORDWEAVE — page shell. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #100d18;
+  min-height: 100%;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+main {
+  width: min(1280px, 100vw);
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  background: #191423;
+}
+.fallback {
+  display: none;
+  color: #f5efe0;
+  text-align: center;
+  padding: 1em;
+}
